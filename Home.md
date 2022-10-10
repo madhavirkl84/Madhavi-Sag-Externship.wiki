@@ -5,6 +5,7 @@ Around 6 years’ experience in the past in web designing and healthcare domain 
 Hands on experience with Selenium-Cucumber framework for automation with Page Object model and re-usability.
 
 **SKILLS**
+
 Through SoftwareAg externship program gained hands on knowledge on following areas
 Manual and Automation testing, Selenium with Cucumber framework, JIRA, Agile methodologies, Git Hub, Jenkin, Eclipse IDE, Core Java. 
 
@@ -12,6 +13,7 @@ Prior Experience -
 Html, CSS, JavaScript, Photoshop, Flash, KBM
 
 **CERTIFICATIONS**
+
 SoftwareAgain Ripples 
 Undergoing the externing training program conducted by SoftwareAG.
 	
@@ -21,8 +23,8 @@ MasterClass Software Testing with Jira & Agile -Be a QA Lead.
 
 
 **WORK EXPERIENCE**
-SoftwareAG Externship – June 2022 – now 
 
+SoftwareAG Externship – June 2022 – now 
 Domain – QA
 
 Project - Resume Screening Application - RSA screens resume and validate eligibility of the applicant using specific keywords. It Filter resumes based on various criteria like qualification, skill, and experience. 
